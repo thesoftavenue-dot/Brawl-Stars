@@ -119,7 +119,7 @@ ul.feat li::before{content:'';position:absolute;left:2px;top:13px;width:17px;hei
 .plat{display:grid;grid-template-columns:repeat(3,1fr);gap:13px}
 .plat .pl{border:1px solid var(--line);border-radius:14px;padding:17px;background:#FBFCFE}
 .plat .pl svg{width:26px;height:26px;stroke:var(--blue);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
-.plat h3{margin:9px 0 4px;font-size:16.5px}
+.plat h3,.plat h2{margin:9px 0 4px;font-size:16.5px}
 .plat p{font-size:14.5px;color:#33435C}
 .plat a{font-weight:700;font-size:14.5px}
 
